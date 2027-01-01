@@ -13,7 +13,7 @@
     <br><br>
     - <strong>Sibyl</strong>: An AI-powered <strong>crypto</strong> insights & trading dashboard built around an agentic framework powered by Protolink. Connect your crypto exchanges, deploy strategies, get advanced crypto analysis and news, all locally, with decrypted locally stored credentials and all powered by Prolink AI agents.
     <br>
-    - <strong>OpenBook</strong>: A local-first, intuitive and fun <strong>language learning</strong>strong> app, with optional AI tutoring powered by ProtoLink.
+    - <strong>OpenBook</strong>: A local-first, intuitive and fun <strong>language learning</strong> app, with optional AI tutoring powered by ProtoLink.
     <br><br>
     Check them out 👇👇.
   </samp>
