@@ -11,7 +11,9 @@
     <br>
     - <strong>ProtoAgent ACP</strong>: A Python-based server that brings Protolink's orchestration natively into your favorite code editors (like Zed and JetBrains) via the Agent Client Protocol.
     <br><br>
-    - <strong>Sibyl</strong>: An AI-powered crypto insights & trading dashboard built around an agentic framework powered by Protolink. Connect your crypto exchanges, deploy strategies, get advanced crypto analysis and news, all locally, with decrypted locally stored credentials and all powered by Prolink AI agents.
+    - <strong>Sibyl</strong>: An AI-powered **crypto** insights & trading dashboard built around an agentic framework powered by Protolink. Connect your crypto exchanges, deploy strategies, get advanced crypto analysis and news, all locally, with decrypted locally stored credentials and all powered by Prolink AI agents.
+    <br>
+    - <strong>OpenBook</strong>: A local-first, intuitive and fun **language learning** app, with optional AI tutoring powered by ProtoLink.
     <br><br>
     Check them out 👇👇.
   </samp>
